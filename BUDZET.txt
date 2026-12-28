@@ -1,0 +1,13 @@
+Aktualizacja: 2026-12-28 17:39:23
+
+KONTA:
+- Asia: 714 tys. G
+- Przemek: 1017 tys. G
+- Rafał: 706 tys. G
+- Mateusz: 703 tys. G
+
+DOMY:
+- Sektor 2 (+18/h): Willa (Przemek)
+- Sektor 3 (+15/h): Apartament (Asia)
+- Sektor 5 (+7/h): Dom (Rafał)
+- Sektor 1 (+4/h): Magazyn (Mateusz)
