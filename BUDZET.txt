@@ -8,6 +8,6 @@ KONTA:
 
 DOMY:
 - Sektor 2 (+18/h): Willa (Przemek) — /tp 739 70 -2027 (koszt 550 tys. G)
-- Sektor 3 (+15/h): Apartament (Azja) — /tp 925 90 -618 (koszt 350 tys. G)
+- Sektor 3 (+15/h): Apartament (Asia) — /tp 925 90 -618 (koszt 350 tys. G)
 - Sektor 5 (+7/h): Dom (Rafał)
 - Sektor 1 (+4/h): Magazyn (Mateusz)
