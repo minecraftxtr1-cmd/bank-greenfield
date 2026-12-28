@@ -1,7 +1,7 @@
 {
-  "konta": {
-    "Asia": 744,
-    "Przemek": 1053,
+  "konto": {
+    "Azja": 394,
+    "Przemek": 503,
     "Rafał": 720,
     "Mateusz": 711
   },
@@ -14,7 +14,7 @@
     {
       "sektor": 3,
       "nazwa": "Apartament",
-      "kto": "Asia"
+      "kto": "Azja"
     },
     {
       "sektor": 5,
