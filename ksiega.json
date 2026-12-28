@@ -1,0 +1,14 @@
+{
+  "konta": {
+    "Asia": 699,
+    "Przemek": 999,
+    "Rafał": 699,
+    "Mateusz": 699
+  },
+  "domy": [
+    {"sektor": 2, "nazwa": "Willa", "kto": "Przemek"},
+    {"sektor": 3, "nazwa": "Apartament", "kto": "Asia"},
+    {"sektor": 5, "nazwa": "Dom", "kto": "Rafał"},
+    {"sektor": 1, "nazwa": "Magazyn", "kto": "Mateusz"}
+  ]
+}
