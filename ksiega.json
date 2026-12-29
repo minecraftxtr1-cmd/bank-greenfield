@@ -1,20 +1,40 @@
 {
   "konto": {
     "Azja": 499,
-    "Przemek": 629,
-    "Rafał": 793,
-    "Mateusz": 757
+    "Przemek": -369371,
+    "Rafał": -689207,
+    "Mateusz": -639243
   },
   "domy": [
     {
       "sektor": 2,
-      "nazwa": "Willa",
+      "nazwa": "Willa / Dom Przemka",
+      "kto": "Przemek"
+    },
+    {
+      "sektor": 2,
+      "nazwa": "Dom Przemka 2",
       "kto": "Przemek"
     },
     {
       "sektor": 3,
-      "nazwa": "Apartament",
+      "nazwa": "Apartament / Dom Asi",
       "kto": "Azja"
+    },
+    {
+      "sektor": 5,
+      "nazwa": "Dom",
+      "kto": "Mateusz"
+    },
+    {
+      "sektor": 5,
+      "nazwa": "Dom Sektor 5",
+      "kto": "Mateusz"
+    },
+    {
+      "sektor": 5,
+      "nazwa": "Dom obok Mateusza",
+      "kto": "Mateusz"
     },
     {
       "sektor": 6,
@@ -22,9 +42,14 @@
       "kto": "Rafał"
     },
     {
-      "sektor": 5,
-      "nazwa": "Dom",
-      "kto": "Mateusz"
+      "sektor": 6,
+      "nazwa": "Dom z garażem",
+      "kto": "Rafał"
+    },
+    {
+      "sektor": 6,
+      "nazwa": "Dom średni między domami Rafała",
+      "kto": "Rafał"
     }
   ]
 }
