@@ -1,6 +1,6 @@
 {
   "konto": {
-    "Azja": 529,
+    "Azja": 209,
     "Przemek": -369299,
     "Rafał": -689141,
     "Mateusz": -639201
@@ -50,6 +50,11 @@
       "sektor": 6,
       "nazwa": "Dom średni między domami Rafała",
       "kto": "Rafał"
+    },
+    {
+      "sektor": 8,
+      "nazwa": "Dom za rzeką",
+      "kto": "Azja"
     }
   ]
 }
