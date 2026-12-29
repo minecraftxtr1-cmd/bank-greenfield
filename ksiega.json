@@ -1,5 +1,5 @@
 {
-  "konta": {
+  "konto": {
     "Azja": 409,
     "Przemek": 521,
     "Rafał": 727,
@@ -17,13 +17,13 @@
       "kto": "Azja"
     },
     {
-      "sektor": 5,
+      "sektor": 6,
       "nazwa": "Dom",
       "kto": "Rafał"
     },
     {
-      "sektor": 1,
-      "nazwa": "Magazyn",
+      "sektor": 5,
+      "nazwa": "Dom",
       "kto": "Mateusz"
     }
   ]
