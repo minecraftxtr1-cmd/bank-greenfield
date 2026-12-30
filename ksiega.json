@@ -1,11 +1,11 @@
 {
-  "aktualizacja": "2026-12-30 22:18:00",
+  "aktualizacja": "2026-12-30 19:43:30",
   "waluta": "G",
   "konta_tys_g": {
-    "Azja": 767,
-    "Przemek": 801,
-    "Rafał": 322,
-    "Mateusz": 1299
+    "Azja": 737,
+    "Przemek": 208,
+    "Rafał": 297,
+    "Mateusz": 189
   },
   "domy": [
     { "sektor": 2, "stawka_h": 18000, "wlasciciel": "Przemek", "nazwa": "Willa / Dom Przemka" },
@@ -42,6 +42,7 @@
       }
     }
   },
-  "magazyny_kupione": []
+  "magazyny": []
 }
+
 
