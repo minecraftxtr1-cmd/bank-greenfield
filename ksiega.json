@@ -1,7 +1,7 @@
 {
   "konto": {
     "Azja": 549,
-    "Przemek": 180,
+    "Przemek": 36,
     "Rafał": 165,
     "Mateusz": 105
   },
@@ -40,6 +40,11 @@
       "sektor": 5,
       "nazwa": "Dom obok Mateusza",
       "kto": "Mateusz"
+    },
+    {
+      "sektor": 5,
+      "nazwa": "Dom Sektor 5 (3276, 72, -1054)",
+      "kto": "Przemek"
     },
     {
       "sektor": 6,
