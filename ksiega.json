@@ -1,49 +1,74 @@
 {
-  "aktualizacja": "2026-12-30 19:43:30",
-  "waluta": "G",
-  "konta_tys_g": {
-    "Azja": 737,
-    "Przemek": 208,
-    "Rafał": 297,
-    "Mateusz": 189
+  "konto": {
+    "Azja": 549,
+    "Przemek": 36,
+    "Rafał": 165,
+    "Mateusz": 105
   },
   "domy": [
-    { "sektor": 2, "stawka_h": 18000, "wlasciciel": "Przemek", "nazwa": "Willa / Dom Przemka" },
-    { "sektor": 2, "stawka_h": 18000, "wlasciciel": "Przemek", "nazwa": "Dom Przemka 2" },
-    { "sektor": 2, "stawka_h": 18000, "wlasciciel": "Azja", "nazwa": "Dom Sektor 2 (656, 69, -2120)" },
-    { "sektor": 3, "stawka_h": 15000, "wlasciciel": "Azja", "nazwa": "Apartament / Dom Asi" },
-    { "sektor": 5, "stawka_h": 7000, "wlasciciel": "Mateusz", "nazwa": "Dom (Mateusz)" },
-    { "sektor": 5, "stawka_h": 7000, "wlasciciel": "Mateusz", "nazwa": "Dom Sektor 5" },
-    { "sektor": 5, "stawka_h": 7000, "wlasciciel": "Mateusz", "nazwa": "Dom obok Mateusza" },
-    { "sektor": 5, "stawka_h": 7000, "wlasciciel": "Przemek", "nazwa": "Dom Sektor 5 (3276, 72, -1054)" },
-    { "sektor": 6, "stawka_h": 11000, "wlasciciel": "Rafał", "nazwa": "Dom (Rafał)" },
-    { "sektor": 6, "stawka_h": 11000, "wlasciciel": "Rafał", "nazwa": "Dom z garażem" },
-    { "sektor": 6, "stawka_h": 11000, "wlasciciel": "Rafał", "nazwa": "Dom średni między domami Rafała" },
-    { "sektor": 8, "stawka_h": 14000, "wlasciciel": "Azja", "nazwa": "Dom za rzeką" }
-  ],
-  "magazyny_konfiguracja": {
-    "limit_mapa": 10,
-    "typy": {
-      "portowy": {
-        "limit": 6,
-        "cena_g": 500000,
-        "stawka_start_h": 16000,
-        "wzrost_24h_h": 2000,
-        "stawka_max_h": 30000,
-        "utrzymanie_pct": 10
-      },
-      "lotniskowy_cargo": {
-        "limit": 4,
-        "cena_g": 1100000,
-        "stawka_start_h": 26000,
-        "wzrost_24h_h": 4000,
-        "stawka_max_h": 48000,
-        "utrzymanie_pct": 10
-      }
+    {
+      "sektor": 2,
+      "nazwa": "Willa / Dom Przemka",
+      "kto": "Przemek"
+    },
+    {
+      "sektor": 2,
+      "nazwa": "Dom Przemka 2",
+      "kto": "Przemek"
+    },
+    {
+      "sektor": 2,
+      "nazwa": "Dom Sektor 2 (656, 69, -2120)",
+      "kto": "Azja"
+    },
+    {
+      "sektor": 3,
+      "nazwa": "Apartament / Dom Asi",
+      "kto": "Azja"
+    },
+    {
+      "sektor": 5,
+      "nazwa": "Dom",
+      "kto": "Mateusz"
+    },
+    {
+      "sektor": 5,
+      "nazwa": "Dom Sektor 5",
+      "kto": "Mateusz"
+    },
+    {
+      "sektor": 5,
+      "nazwa": "Dom obok Mateusza",
+      "kto": "Mateusz"
+    },
+    {
+      "sektor": 5,
+      "nazwa": "Dom Sektor 5 (3276, 72, -1054)",
+      "kto": "Przemek"
+    },
+    {
+      "sektor": 6,
+      "nazwa": "Dom",
+      "kto": "Rafał"
+    },
+    {
+      "sektor": 6,
+      "nazwa": "Dom z garażem",
+      "kto": "Rafał"
+    },
+    {
+      "sektor": 6,
+      "nazwa": "Dom średni między domami Rafała",
+      "kto": "Rafał"
+    },
+    {
+      "sektor": 8,
+      "nazwa": "Dom za rzeką",
+      "kto": "Azja"
     }
-  },
-  "magazyny_kupione": []
+  ]
 }
+
 
 
 
