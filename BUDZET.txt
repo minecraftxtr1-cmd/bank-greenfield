@@ -1,21 +1,47 @@
-Aktualizacja: 2026-12-30 19:43:30
+{
+  "aktualizacja": "2026-12-30 19:43:30",
+  "waluta": "G",
+  "konta_tys_g": {
+    "Azja": 737,
+    "Przemek": 208,
+    "Rafał": 297,
+    "Mateusz": 189
+  },
+  "domy": [
+    { "sektor": 2, "stawka_h": 18000, "wlasciciel": "Przemek", "nazwa": "Willa / Dom Przemka" },
+    { "sektor": 2, "stawka_h": 18000, "wlasciciel": "Przemek", "nazwa": "Dom Przemka 2" },
+    { "sektor": 2, "stawka_h": 18000, "wlasciciel": "Azja", "nazwa": "Dom Sektor 2 (656, 69, -2120)" },
+    { "sektor": 3, "stawka_h": 15000, "wlasciciel": "Azja", "nazwa": "Apartament / Dom Asi" },
+    { "sektor": 5, "stawka_h": 7000, "wlasciciel": "Mateusz", "nazwa": "Dom (Mateusz)" },
+    { "sektor": 5, "stawka_h": 7000, "wlasciciel": "Mateusz", "nazwa": "Dom Sektor 5" },
+    { "sektor": 5, "stawka_h": 7000, "wlasciciel": "Mateusz", "nazwa": "Dom obok Mateusza" },
+    { "sektor": 5, "stawka_h": 7000, "wlasciciel": "Przemek", "nazwa": "Dom Sektor 5 (3276, 72, -1054)" },
+    { "sektor": 6, "stawka_h": 11000, "wlasciciel": "Rafał", "nazwa": "Dom (Rafał)" },
+    { "sektor": 6, "stawka_h": 11000, "wlasciciel": "Rafał", "nazwa": "Dom z garażem" },
+    { "sektor": 6, "stawka_h": 11000, "wlasciciel": "Rafał", "nazwa": "Dom średni między domami Rafała" },
+    { "sektor": 8, "stawka_h": 14000, "wlasciciel": "Azja", "nazwa": "Dom za rzeką" }
+  ],
+  "magazyny_konfiguracja": {
+    "limit_mapa": 10,
+    "typy": {
+      "portowy": {
+        "limit": 6,
+        "cena_g": 500000,
+        "stawka_start_h": 16000,
+        "wzrost_24h_h": 2000,
+        "stawka_max_h": 30000,
+        "utrzymanie_pct": 10
+      },
+      "lotniskowy_cargo": {
+        "limit": 4,
+        "cena_g": 1100000,
+        "stawka_start_h": 26000,
+        "wzrost_24h_h": 4000,
+        "stawka_max_h": 48000,
+        "utrzymanie_pct": 10
+      }
+    }
+  },
+  "magazyny": []
+}
 
-KONTA:
-- Azja: 737 tys. G
-- Przemek: 208 tys. G
-- Rafał: 297 tys. G
-- Mateusz: 189 tys. G
-
-DOMY:
-- Sektor 2 (+18/h): Willa / Dom Przemka (Przemek)
-- Sektor 2 (+18/h): Dom Przemka 2 (Przemek)
-- Sektor 2 (+18/h): Dom Sektor 2 (656, 69, -2120) (Azja)
-- Sektor 3 (+15/h): Apartament / Dom Asi (Azja)
-- Sektor 5 (+7/h): Dom (Mateusz)
-- Sektor 5 (+7/h): Dom Sektor 5 (Mateusz)
-- Sektor 5 (+7/h): Dom obok Mateusza (Mateusz)
-- Sektor 5 (+7/h): Dom Sektor 5 (3276, 72, -1054) (Przemek)
-- Sektor 6 (+11/h): Dom (Rafał)
-- Sektor 6 (+11/h): Dom z garażem (Rafał)
-- Sektor 6 (+11/h): Dom średni między domami Rafała (Rafał)
-- Sektor 8 (+14/h): Dom za rzeką (Azja)
