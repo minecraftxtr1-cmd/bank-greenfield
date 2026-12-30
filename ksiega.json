@@ -1,9 +1,11 @@
 {
-  "konto": {
-    "Azja": 831,
-    "Przemek": 294,
-    "Rafał": 363,
-    "Mateusz": 231
+  "aktualizacja": "2026-12-30 21:59:00",
+  "waluta": "G",
+  "konta_tys_g": {
+    "Azja": 767,
+    "Przemek": 801,
+    "Rafał": 322,
+    "Mateusz": 1299
   },
   "domy": [
     {
