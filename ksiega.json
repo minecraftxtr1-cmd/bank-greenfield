@@ -1,9 +1,9 @@
 {
   "konto": {
-    "Azja": 1050,
-    "Przemek": 144,
-    "Rafał": 132,
-    "Mateusz": 84
+    "Azja": 314,
+    "Przemek": 0,
+    "Rafał": 0,
+    "Mateusz": 0
   },
   "domy": [
     {
@@ -15,6 +15,11 @@
       "sektor": 2,
       "nazwa": "Dom Przemka 2",
       "kto": "Przemek"
+    },
+    {
+      "sektor": 2,
+      "nazwa": "Dom Sektor 2 (656, 69, -2120)",
+      "kto": "Azja"
     },
     {
       "sektor": 3,
