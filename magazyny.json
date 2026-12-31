@@ -1,0 +1,9 @@
+[
+  {
+    "nazwa": "Magazyn lotniskowy cargo",
+    "typ": "lotniskowy_cargo",
+    "kto": "Przemek",
+    "kupiony_utc": "2026-12-31T09:55:00+00:00",
+    "bufor_tys_g": 0.0
+  }
+]
