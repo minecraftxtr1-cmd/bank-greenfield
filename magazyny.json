@@ -3,14 +3,37 @@
     "nazwa": "Magazyn lotniskowy cargo",
     "typ": "lotniskowy_cargo",
     "kto": "Przemek",
-    "kupiony_utc": "2026-12-31T09:55:00+00:00",
+    "kupiony_utc": "2026-12-31T09:00:00+00:00",
     "bufor_tys_g": 0.0
   },
   {
     "nazwa": "Magazyn lotniskowy cargo 2",
     "typ": "lotniskowy_cargo",
     "kto": "Przemek",
-    "kupiony_utc": "2027-01-01T21:45:00+00:00",
+    "kupiony_utc": "2027-01-01T09:00:00+00:00",
+    "bufor_tys_g": 0.0
+  },
+  {
+    "nazwa": "Magazyn portowy Przemka 1",
+    "typ": "portowy_cargo",
+    "kto": "Przemek",
+    "kupiony_utc": "2027-01-02T09:00:00+00:00",
+    "bufor_tys_g": 0.0
+  },
+  {
+    "nazwa": "Magazyn portowy Przemka 2",
+    "typ": "portowy_cargo",
+    "kto": "Przemek",
+    "kupiony_utc": "2027-01-02T09:00:00+00:00",
+    "bufor_tys_g": 0.0
+  },
+  {
+    "nazwa": "Magazyn portowy Asi",
+    "typ": "portowy_cargo",
+    "kto": "Azja",
+    "kupiony_utc": "2027-01-02T09:00:00+00:00",
     "bufor_tys_g": 0.0
   }
 ]
+
+
