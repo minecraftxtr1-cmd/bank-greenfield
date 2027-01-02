@@ -1,7 +1,7 @@
 {
   "konto": {
-    "Azja": 3681,
-    "Przemek": 2856,
+    "Azja": 2211,
+    "Przemek": 1906,
     "Rafał": 2368,
     "Mateusz": 2601
   },
@@ -19,6 +19,11 @@
     {
       "sektor": 2,
       "nazwa": "Dom Sektor 2 (656, 69, -2120)",
+      "kto": "Azja"
+    },
+    {
+      "sektor": 2,
+      "nazwa": "Nowy dom Sektor 2 (770 tys. G)",
       "kto": "Azja"
     },
     {
