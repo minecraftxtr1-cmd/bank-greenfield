@@ -8,7 +8,7 @@ MAGAZYNY_FILE = Path("magazyny.json")
 TXT_FILE = Path("BUDZET.txt")
 
 TYPY_MAGAZYNOW = {
-    "portowy": {
+    "portowy_cargo": {
         "start_tys_h": 16,
         "wzrost_24h_tys_h": 2,
         "max_tys_h": 30,
@@ -72,10 +72,14 @@ for d in dane["domy"]:
 if magazyny:
     linie += ["", "MAGAZYNY:"]
     for m in magazyny:
-        cfg = TYPY_MAGAZYNOW[m["typ"]]
+        cfg = TYPY_MAGAZYNOW.get(m["typ"])
+        if not cfg:
+            linie.append(f"- {m['nazwa']} ({m['typ']}, {m['kto']}): brak konfiguracji typu")
+            continue
         stawka = m.get("aktualna_stawka_tys_h", cfg["start_tys_h"])
         linie.append(
             f"- {m['nazwa']} ({m['typ']}, {m['kto']}): {stawka}/h brutto, -{cfg['oplata_pct']}% opłaty"
         )
 
 TXT_FILE.write_text("\n".join(linie) + "\n", encoding="utf-8")
+
