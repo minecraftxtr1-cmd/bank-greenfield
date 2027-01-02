@@ -1,10 +1,10 @@
-Aktualizacja: 2027-01-02 04:39:24
+Aktualizacja: 2027-01-02 05:35:29
 
 KONTA:
-- Azja: 3352 tys. G
-- Przemek: 2199 tys. G
-- Rafał: 2137 tys. G
-- Mateusz: 2454 tys. G
+- Azja: 3399 tys. G
+- Przemek: 2292 tys. G
+- Rafał: 2170 tys. G
+- Mateusz: 2475 tys. G
 
 DOMY:
 - Sektor 2 (+18/h): Willa / Dom Przemka (Przemek)
