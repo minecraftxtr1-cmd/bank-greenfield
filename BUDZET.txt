@@ -1,10 +1,10 @@
-Aktualizacja: 2027-01-02 12:35:01
+Aktualizacja: 2027-01-02 12:59:55
 
 KONTA:
-- Azja: 2341 tys. G
-- Przemek: 2098 tys. G
-- Rafał: 2434 tys. G
-- Mateusz: 2643 tys. G
+- Azja: 2290 tys. G
+- Przemek: 2034 tys. G
+- Rafał: 2401 tys. G
+- Mateusz: 2622 tys. G
 
 DOMY:
 - Sektor 2 (+18/h): Willa / Dom Przemka (Przemek)
@@ -23,4 +23,7 @@ DOMY:
 
 MAGAZYNY:
 - Magazyn lotniskowy cargo (lotniskowy_cargo, Przemek): 34/h brutto, -10% opłaty
-- Magazyn lotniskowy cargo 2 (lotniskowy_cargo, Przemek): 26/h brutto, -10% opłaty
+- Magazyn lotniskowy cargo 2 (lotniskowy_cargo, Przemek): 30/h brutto, -10% opłaty
+- Magazyn portowy Przemka 1 (portowy_cargo, Przemek): 16/h brutto, -10% opłaty
+- Magazyn portowy Przemka 2 (portowy_cargo, Przemek): 16/h brutto, -10% opłaty
+- Magazyn portowy Asi (portowy_cargo, Azja): 16/h brutto, -10% opłaty
